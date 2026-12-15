@@ -56,6 +56,8 @@
       letter-spacing: 0.02em;
     }
     .btn:hover { background: #241b13; color: #fff; }
+    .btn-secondary { background: transparent; color: var(--deep-brown); border-color: var(--border-strong); }
+    .btn-secondary:hover { background: rgba(58,43,30,0.06); color: var(--ink); }
     .btn-note { margin: 10px 0 0; color: var(--muted); font-size: 0.93rem; }
     .offline-note { margin: 12px 0 0; color: var(--ink-soft); }
     h2 { font-size: 1.3rem; margin: 0 0 10px; }
@@ -82,6 +84,7 @@
     tr:last-child th, tr:last-child td { border-bottom: 0; }
     th { color: var(--muted); font-weight: 700; width: 36%; }
     code { word-break: break-all; background: rgba(90,62,34,0.08); padding: 2px 6px; border-radius: 5px; font-size: 0.92em; }
+    .badge { display: inline-block; margin: 0 0 8px; padding: 4px 10px; border-radius: 999px; background: rgba(58,43,30,0.08); color: var(--deep-brown); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; }
     footer { margin: 26px 0 4px; padding-top: 16px; border-top: 1px solid rgba(90,62,34,0.22); color: var(--muted); font-size: 0.92rem; }
     footer a { color: var(--ink-soft); font-weight: 600; text-decoration: none; margin-right: 14px; }
     footer a:hover { color: var(--ink); text-decoration: underline; }
@@ -99,6 +102,7 @@
       <a class="brand" href="../">CHRONOBIBLE</a>
       <nav aria-label="Main">
         <a href="../">Home</a>
+        <a href="../app/">Web App</a>
         <a href="../#timeline">Timeline</a>
       </nav>
     </header>
@@ -110,54 +114,64 @@
 
       <div class="card download-card current-release" aria-labelledby="current-release-title">
         <p class="badge">Current stable release</p>
-        <h2 id="current-release-title">Version 1.6.0 (current release)</h2>
-        <p class="meta"><strong>Version 1.6.0</strong> · Version code <strong>10600</strong> · Package <strong>com.cronobible.app</strong> · Android APK · <strong>6.32 MB</strong> (6,621,289 bytes) · Release date <strong>12 December 2026</strong></p>
-        <p><a class="btn" href="./chronobible-1.6.0-10600-signed.apk" download="chronobible-1.6.0-10600-signed.apk">Download ChronoBible v1.6.0 APK</a></p>
-        <p class="btn-note">Direct download: <a href="./chronobible-1.6.0-10600-signed.apk" download="chronobible-1.6.0-10600-signed.apk">chronobible-1.6.0-10600-signed.apk</a></p>
+        <h2 id="current-release-title">Version 1.6.1 (current release)</h2>
+        <p class="meta"><strong>Version 1.6.1</strong> · Version code <strong>10601</strong> · Package <strong>com.cronobible.app</strong> · Android APK · <strong>6.32 MB</strong> (6,622,145 bytes) · Release date <strong>15 December 2026</strong></p>
+        <p><a class="btn" href="./chronobible-1.6.1-10601-signed.apk" download="chronobible-1.6.1-10601-signed.apk">Download ChronoBible v1.6.1 APK</a></p>
+        <p class="btn-note">Direct download: <a href="./chronobible-1.6.1-10601-signed.apk" download="chronobible-1.6.1-10601-signed.apk">chronobible-1.6.1-10601-signed.apk</a></p>
       </div>
 
       <details class="tech-details" open>
-        <summary>Technical Release Details — Version 1.6.0</summary>
+        <summary>Technical Release Details — Version 1.6.1</summary>
         <div class="tech-body">
-          <p class="tech-intro">Verification information for the v1.6.0 Android release (built 12 December 2026 13:04:57 WAT / 13:07:09 WAT signed artifact timestamp, Africa/Lagos).</p>
+          <p class="tech-intro">Verification information for the v1.6.1 Android release (signed artifact timestamp 15 December 2026 06:28:59 WAT, Africa/Lagos; version metadata as embedded in APK).</p>
           <table>
             <tbody>
               <tr><th scope="row">Application package ID</th><td><code>com.cronobible.app</code></td></tr>
-              <tr><th scope="row">Version</th><td><code>1.6.0</code></td></tr>
-              <tr><th scope="row">Version code</th><td><code>10600</code></td></tr>
-              <tr><th scope="row">APK filename</th><td><code>chronobible-1.6.0-10600-signed.apk</code></td></tr>
-              <tr><th scope="row">File size</th><td>6.32 MB (6,621,289 bytes)</td></tr>
-              <tr><th scope="row">APK SHA-256 checksum</th><td><code>189a434efc9b088cca1ad47e75be3c35b6cd05a18a99184230f8a269724f8f56</code></td></tr>
+              <tr><th scope="row">Version</th><td><code>1.6.1</code></td></tr>
+              <tr><th scope="row">Version code</th><td><code>10601</code></td></tr>
+              <tr><th scope="row">APK filename</th><td><code>chronobible-1.6.1-10601-signed.apk</code></td></tr>
+              <tr><th scope="row">File size</th><td>6.32 MB (6,622,145 bytes)</td></tr>
+              <tr><th scope="row">APK SHA-256 checksum</th><td><code>36968575ed59fa0d243a310153a70cbf5dadec1c66434efdbaadb097594aa9bf</code></td></tr>
               <tr><th scope="row">Signing certificate SHA-256 fingerprint</th><td><code>c8f0f7ae7191dd17a9d6a763c7ff557d546d5dbac4b1d4ab2f63f487d19b1916</code></td></tr>
-              <tr><th scope="row">Older release history</th><td><a href="https://github.com/premierfoodprocessing/ChronoBible/releases">github.com/premierfoodprocessing/ChronoBible/releases</a></td></tr>
+              <tr><th scope="row">Min / Target SDK</th><td>24 / 36</td></tr>
+              <tr><th scope="row">Signature scheme</th><td>APK Signature Scheme v2 (verified)</td></tr>
             </tbody>
           </table>
         </div>
       </details>
 
       <div class="card" aria-labelledby="install">
-        <h2 id="install">Installation instructions (v1.6.0)</h2>
+        <h2 id="install">Installation instructions (v1.6.1)</h2>
         <ol>
-          <li>Tap <strong>Download ChronoBible v1.6.0 APK</strong> above to download <strong>chronobible-1.6.0-10600-signed.apk</strong> to your Android device.</li>
-          <li>Open the downloaded file from your browser or file manager.</li>
-          <li>If prompted, allow installation from this source (<em>Install unknown apps</em>). Install apps only from sources you trust.</li>
-          <li>Tap <strong>Install</strong>. If a previous version is already installed, Android may update it in place.</li>
-          <li>Open ChronoBible and begin your reading journey.</li>
+          <li>Tap <strong>Download ChronoBible v1.6.1 APK</strong> above to download <strong>chronobible-1.6.1-10601-signed.apk</strong> to your Android device.</li>
+          <li>Open the downloaded APK file.</li>
+          <li>If Android asks you to allow installation from your browser or file manager, allow it for that app and return to the installer.</li>
+          <li>Confirm the install when Android asks for permission to install the update/application.</li>
+          <li>Open ChronoBible and confirm the version shown in <strong>Settings</strong> is <strong>v1.6.1</strong>.</li>
         </ol>
-        <p class="btn-note">Optional: after downloading, verify the file using the SHA-256 checksum shown in the Technical Release Details.</p>
+        <p class="offline-note">This is the same ChronoBible app package (<code>com.cronobible.app</code>). Installing it updates an existing ChronoBible installation. Your reading progress stays on your device.</p>
       </div>
 
       <div class="card" aria-labelledby="previous-releases">
-        <h2 id="previous-releases">Previous releases</h2>
-        <p class="meta">Older ChronoBible Android releases are no longer offered as direct downloads on this page.</p>
-        <p class="btn-note">For previous release history, see <a href="https://github.com/premierfoodprocessing/ChronoBible/releases">GitHub releases</a>.</p>
+        <h2 id="previous-releases">Previous approved releases (rollback/history)</h2>
+        <p class="meta">Previous signed releases remain available for rollback/reference. The current production release is <strong>1.6.1 (10601)</strong>.</p>
+        <table>
+          <tbody>
+            <tr><th scope="row">v1.6.0 (10600)</th><td><a href="./chronobible-1.6.0-10600-signed.apk" download="chronobible-1.6.0-10600-signed.apk">chronobible-1.6.0-10600-signed.apk</a><br /><span class="meta">SHA-256: <code>189a434efc9b088cca1ad47e75be3c35b6cd05a18a99184230f8a269724f8f56</code></span></td></tr>
+            <tr><th scope="row">v1.5.1 (10501)</th><td><a href="./chronobible-1.5.1.apk" download="chronobible-1.5.1.apk">chronobible-1.5.1.apk</a></td></tr>
+            <tr><th scope="row">Older release history</th><td><a href="https://github.com/premierfoodprocessing/ChronoBible/releases">github.com/premierfoodprocessing/ChronoBible/releases</a></td></tr>
+          </tbody>
+        </table>
       </div>
     </main>
 
     <footer>
       <a href="../">Home</a>
-      <a href="../#timeline">Timeline</a>
+      <a href="../app/">Web App</a>
       <a href="https://github.com/premierfoodprocessing/ChronoBible">GitHub</a>
+      <a href="../#about">About</a>
+      <div style="margin-top:10px;">ChronoBible · Current release: Website &amp; Browser Web App v1.6.1 (15 December 2026); Android v1.6.1 (versionCode 10601, 15 December 2026).</div>
+      <div style="margin-top:6px;">Support: <a href="mailto:support@chronobible.com.ng">support@chronobible.com.ng</a></div>
     </footer>
   </div>
 </body>
