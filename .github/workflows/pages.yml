@@ -34,6 +34,7 @@ jobs:
           cp -R download _public/
           [ -d report ] && cp -R report _public/ || true
           [ -d app ] && cp -R app _public/ || true
+          [ -d debug ] && cp -R debug _public/ || true
           # Root CNAME handled by GitHub Pages settings/custom domain; do not invent.
 
       - name: Upload Pages artifact
